@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: service-processor-1099
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/service-processor-1099
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
